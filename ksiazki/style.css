@@ -1,0 +1,243 @@
+
+*{
+    box-sizing:border-box
+}
+body{
+    margin:0;
+    font-family:Georgia,serif;
+    background:#fdf3e3;
+    color:#3b2412;
+    line-height:1.55;
+    display:grid;
+    grid-template-columns:1fr;
+    grid-template-areas:"head" "nav" "main" "foot"}
+header{
+    grid-area:head;
+    background:#7a431c;
+    padding:12px 4%;
+    text-align:center}
+.tytul{
+    font-size:x-large;
+    font-weight:bold;
+    color:red;
+    animation:tytul 5s infinite}
+@keyframes tytul{
+    0%{color:red;transform:scale(1)}
+    10%{color:orange}
+    20%{color:yellow}
+     30%{color:greenyellow}
+    40%{color:green}
+    50%{color:aqua;transform:scale(1.08)}
+    60%{color:blue}70%{color:blueviolet}
+    80%{color:darkorchid}
+    90%{color:magenta}
+    100%{color:hotpink;transform:scale(1)}
+}
+#tg{
+    position:absolute;
+    opacity:0
+}
+.burger{
+    display:inline-block;
+    margin-top:8px;
+    padding:6px 16px;
+    background:#be682a;
+    color:#fff;
+    border-radius:4px;
+    cursor:pointer}
+nav{
+    grid-area:nav;
+    display:none;
+    background:#3b2412}
+#tg:checked ~ nav{
+    display:flex;
+    flex-direction:column
+}
+nav a{
+    color:bisque;
+    text-decoration:none;
+    padding:14px 5%;
+    border-bottom:1px solid #7a431c
+}
+nav a:hover,nav a.aktywna{
+    background:#be682a;
+    color:#fff
+}
+main{
+    grid-area:main;
+    padding:3%;
+    background:#fffaf2
+}
+aside{
+    grid-area:side;
+    display:none;
+    background:#e3efe3;
+    padding:3%;
+    border:2px solid #689468
+}
+footer{
+    grid-area:foot;
+    background:#7a431c;
+    color:bisque;
+    text-align:center;
+    padding:10px
+}
+h1,h2{
+    color:#7a431c
+}
+h2{
+    border-bottom:2px solid #be682a
+}
+a{
+    color:#2a6f5a
+}
+img.okladka{
+    max-width:100%;
+    width:240px;
+    display:block;
+    margin:auto
+}
+.galeria{
+    position:relative;
+    height:240px;
+    background:#3b2412;
+    border-radius:8px;
+    overflow:hidden
+}
+.galeria img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    opacity:0;
+    animation:pokaz 20s infinite
+}
+@keyframes pokaz{
+    0%{opacity:0}
+    5%,20%{opacity:1}
+    25%,100%{opacity:0}
+}
+.tabela-wrap{
+    overflow-x:auto
+}
+table{
+    border-collapse:collapse;
+    width:100%;
+    background:#fff
+}
+th,td{
+    border:1px solid #689468;
+    padding:8px;
+    text-align:left
+}
+th{
+    background:#689468;
+    color:#fff
+}
+tr:nth-child(even){
+    background:#eef5ee
+}
+video,iframe{
+    max-width:100%
+}
+video{
+    width:100%
+}
+form{
+    background:#fff;
+    border:2px solid #be682a;
+    border-radius:8px;
+    padding:12px
+}
+fieldset{
+    border:1px solid #689468;
+    margin-bottom:12px
+}
+input[type=text],input[type=number],select,textarea{
+    width:100%;
+    max-width:420px;
+    padding:6px;
+    margin:4px 0
+}
+button{
+    background:aquamarine;
+    border:1px solid #386d5b;
+    padding:8px 18px;
+    margin:4px;
+    cursor:pointer;
+    font-size:1em
+}
+button:hover{
+    background:#7fe0c0
+}
+
+/* ===== TABLET 600px - 1200px ===== */
+@media (min-width:600px) and (max-width:1199px){
+ body{
+    grid-template-columns:2fr 1fr;
+    grid-template-areas:"head head" "nav nav" "main side" "foot foot"}
+ .burger{
+    display:none
+}
+ nav{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:10px;
+    padding:10px;
+    background:#be682a}
+ nav a{
+    border:2px solid bisque;
+    border-radius:20px;
+    padding:6px 18px
+}
+ nav a:hover,nav a.aktywna{
+    background:#3b2412
+}
+ aside{
+    display:block
+}
+ .galeria{
+    height:320px
+}
+ .tytul{
+    font-size:xx-large
+}
+}
+
+
+@media (min-width:1200px){
+ body{grid-template-columns:230px 1fr 280px;
+    grid-template-areas:"head head head" "nav main side" "foot foot foot"}
+ .burger{
+    display:none
+}
+ nav{
+    display:flex;
+    flex-direction:column;
+    padding-top:20px
+}
+ nav a{
+    border-bottom:0;
+    border-left:6px solid transparent;
+    font-size:1.1em
+}
+ nav a:hover,nav a.aktywna{
+    border-left-color:gold;
+    padding-left:calc(5% + 12px)
+}
+ aside{
+    display:block
+}
+ .galeria{
+    height:400px
+}
+ .tytul{
+    font-size:xxx-large;
+    letter-spacing:3px
+}
+ main{
+    padding:2% 3%
+}
+}

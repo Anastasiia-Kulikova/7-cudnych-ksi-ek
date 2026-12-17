@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Anastasiia Kulikova">
+    <meta name="description" content="Opis serii Percy Jackson i bogowie olimpijscy">
+    <meta name="keywords" content="książki, ulubione książki, fantasy, manga, Percy Jackson">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Percy Jackson</title>
+</head>
+<body>
+    <input type="checkbox" id="tg">
+    <header>
+        <div class="tytul">Moje ulubione książki</div>
+        <label for="tg" class="burger">☰ Menu</label>
+    </header>
+    <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="index.html#inne">Inne książki</a>
+        <a href="percy.html" class="aktywna">Percy Jackson</a>
+        <a href="#mapy">Mapa</a>
+        <a href="#Pytanka">Ankieta</a>
+    </nav>
+    <main>
+        <h1 id="gora">Percy Jackson i Bogowie Olimpijscy</h1>
+        <p>Na tej stronie: <a href="#fabula">Fabuła</a> | <a href="#serie">Serie</a> | <a href="#media">Film i muzyka</a> | <a href="#mapy">Mapa</a> | <a href="#Pytanka">Ankieta</a></p>
+        <img class="okladka" src="media/1.jpg" alt="Percy Jackson Złodziej Pioruna">
+
+        <h2 id="fabula">Fabuła</h2>
+        <p>Dwunastoletni Percy odkrywa, że jest półbogiem, synem Posejdona, i wyrusza na misję odzyskania skradzionego pioruna Zeusa.</p>
+
+        <h2 id="serie">Serie</h2>
+        <div class="tabela-wrap">
+            <table>
+                <tr><th>Seria</th><th>Liczba tomów</th></tr>
+                <tr><td>Bogowie Olimpijscy</td><td>5</td></tr>
+                <tr><td>Herosi Olimpu</td><td>5</td></tr>
+            </table>
+        </div>
+        <h3>Tomy serii „Bogowie Olimpijscy”</h3>
+        <ol>
+            <li>Złodziej Pioruna</li><li>Morze Potworów</li><li>Klątwa Tytana</li>
+            <li>Bitwa w Labiryncie</li><li>Ostatni Olimpijczyk</li>
+        </ol>
+        <h3>Dlaczego ją lubię</h3>
+        <ul><li>mitologia grecka</li><li>humor</li><li>świetni bohaterowie</li></ul>
+
+        <h2 id="media">Film i muzyka</h2>
+        <video controls><source src="media/film.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje wideo.</video>
+        <p><audio controls><source src="media/muzyka.mp3" type="audio/mpeg"></audio></p>
+        <p>Więcej: <a href="https://pl.wikipedia.org/wiki/Percy_Jackson_i_bogowie_olimpijscy" target="_blank" rel="noopener">Wikipedia ↗</a>
+        · <a href="https://rickriordan.com" target="_blank" rel="noopener">Strona autora ↗</a></p>
+
+        <hr>
+        <h2 id="mapy">Gdzie leży Obóz Herosów?</h2>
+        <p>Obóz Herosów z książek o Percym Jacksonie znajduje się na Long Island w stanie Nowy Jork.</p>
+        <iframe src="https://www.google.com/maps?q=Long+Island,+New+York&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa Google"></iframe>
+
+        <hr>
+        <h2 id="Pytanka">Ankieta</h2>
+        <form action="percy.html" method="get">
+            <fieldset>
+                <legend>Czy lubisz czytać książki?</legend>
+                <input type="radio" id="tak" name="lubisz" value="tak" checked>
+                <label for="tak">Tak</label>
+                <input type="radio" id="nie" name="lubisz" value="nie">
+                <label for="nie">Nie</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Które z tych książek już znasz?</legend>
+                <input type="checkbox" name="ksiazki" id="k_percy" value="percy">
+                <label for="k_percy">Percy Jackson</label><br>
+                <input type="checkbox" name="ksiazki" id="k_oshi" value="oshi">
+                <label for="k_oshi">Oshi no Ko (Moja gwiazda)</label><br>
+                <input type="checkbox" name="ksiazki" id="k_zielarka" value="zielarka">
+                <label for="k_zielarka">Zapiski Zielarki</label><br>
+                <input type="checkbox" name="ksiazki" id="k_willa" value="willa">
+                <label for="k_willa">Willa, dziewczyna z lasu</label><br>
+                <input type="checkbox" name="ksiazki" id="k_hp" value="hp">
+                <label for="k_hp">Harry Potter</label><br>
+                <input type="checkbox" name="ksiazki" id="k_vanitas" value="vanitas">
+                <label for="k_vanitas">Księga Vanitasu</label>
+            </fieldset>
+
+            <p>
+                <label for="czesto">Jak często czytasz książki?</label><br>
+                <select id="czesto" name="czesto">
+                    <option value="codziennie">Codziennie</option>
+                    <option value="tydzien">Raz w tygodniu</option>
+                    <option value="miesiac">Raz w miesiącu</option>
+                    <option value="nigdy">Prawie wcale</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="ilosc">Ile książek przeczytałeś/aś w tym roku?</label><br>
+                <input type="number" id="ilosc" name="ilosc" min="0" max="500">
+            </p>
+
+            <p>
+                <label for="ulubiona">Jaka jest twoja ulubiona książka?</label><br>
+                <input type="text" id="ulubiona" name="ulubiona">
+            </p>
+
+            <button type="submit">Wyślij</button>
+            <button type="reset">Wyczyść</button>
+        </form>
+
+        <p><a href="#gora">↑ Na górę strony</a> · <a href="index.html">← Strona główna</a></p>
+    </main>
+    <aside>
+        <h2>Czy wiesz, że?</h2>
+        <ul>
+            <li>Pierwszy tom Percy'ego Jacksona wyszedł w 2005 roku.</li>
+            <li>Harry Potter to 7 tomów głównej serii.</li>
+            <li>Ta ramka znika na telefonach.</li>
+        </ul>
+    </aside>
+    <footer>Anastasiia KUlikova</footer>
+</body>
+</html>
